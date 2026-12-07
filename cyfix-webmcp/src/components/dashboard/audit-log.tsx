@@ -20,7 +20,7 @@ export function AuditLog() {
             Every human and agent action will appear here — nothing happens silently.
           </p>
         ) : (
-          <ul className="divide-y divide-graphite-700">
+          <ul className="divide-y divide-white/[0.07]">
             {entries.map((e) => (
               <li key={e.id} className="flex items-start gap-3 px-4 py-3 sm:px-5">
                 <div className="mt-0.5 shrink-0 text-graphite-500">

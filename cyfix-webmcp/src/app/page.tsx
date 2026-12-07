@@ -11,7 +11,7 @@ import { Footer } from "@/components/landing/footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-graphite-950">
+    <main className="relative min-h-screen">
       <LandingNav />
       <Hero />
       <DemoVideo />

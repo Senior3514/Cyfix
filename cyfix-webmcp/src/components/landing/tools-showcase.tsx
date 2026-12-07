@@ -92,12 +92,12 @@ export function ToolsShowcase() {
             <div
               key={t.name}
               className={cn(
-                "group relative flex min-w-0 flex-col gap-2.5 rounded-xl border border-graphite-700 bg-graphite-900/60 p-4 transition-colors hover:border-teal-500/40",
-                t.gated && "border-teal-500/25",
+                "group glass-panel relative flex min-w-0 flex-col gap-2.5 rounded-2xl p-5 backdrop-blur-xl transition-all duration-200 hover:-translate-y-0.5",
+                t.gated && "shadow-[0_0_0_1px_rgba(45,212,191,0.2)]",
               )}
             >
               <div className="flex items-start justify-between gap-2">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-graphite-700 bg-graphite-950 text-teal-400">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.05] text-teal-400">
                   {t.icon}
                 </span>
                 {t.gated && (

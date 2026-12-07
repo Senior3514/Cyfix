@@ -66,7 +66,7 @@ export function ScoreSummary({
             </div>
           </div>
 
-          <div className="flex shrink-0 items-center justify-between gap-4 border-t border-graphite-700 pt-4 sm:justify-end sm:border-0 sm:pt-0">
+          <div className="flex shrink-0 items-center justify-between gap-4 border-t border-white/[0.08] pt-4 sm:justify-end sm:border-0 sm:pt-0">
             <p className="font-display text-xs font-semibold uppercase tracking-wide text-graphite-500">
               Security score
             </p>
@@ -74,11 +74,11 @@ export function ScoreSummary({
           </div>
         </div>
 
-        <div className="border-t border-graphite-700 pt-5">
+        <div className="border-t border-white/[0.08] pt-5">
           <CategoryGauges findings={result.findings} />
         </div>
 
-        <div className="border-t border-graphite-700 pt-5">
+        <div className="border-t border-white/[0.08] pt-5">
           <CoverageMap findings={result.findings} selectedId={selectedId} onSelect={onSelect} />
         </div>
       </CardBody>

@@ -52,15 +52,18 @@ export function Features() {
           One shared surface for authorized scanning, explanation, remediation, and reporting.
         </p>
       </div>
-      <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-14 grid gap-6 sm:grid-cols-2">
         {FEATURES.map(({ icon: Icon, title, body }) => (
-          <Card key={title} className="transition-colors hover:border-teal-500/40">
-            <CardBody>
-              <div className="mb-4 inline-flex rounded-lg bg-teal-500/10 p-2.5 text-teal-400">
-                <Icon size={20} />
+          <Card
+            key={title}
+            className="group transition-transform duration-200 hover:-translate-y-1 hover:shadow-glow"
+          >
+            <CardBody className="p-7 sm:p-8">
+              <div className="mb-5 inline-flex rounded-2xl bg-teal-500/10 p-3.5 text-teal-400 transition-colors group-hover:bg-teal-500/15">
+                <Icon size={24} />
               </div>
-              <h3 className="font-display text-sm font-semibold text-white">{title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-graphite-500">{body}</p>
+              <h3 className="font-display text-base font-semibold text-white">{title}</h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-graphite-500">{body}</p>
             </CardBody>
           </Card>
         ))}

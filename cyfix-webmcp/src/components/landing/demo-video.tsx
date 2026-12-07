@@ -40,7 +40,7 @@ export function DemoVideo() {
           </p>
         </div>
 
-        <div className="mt-9 overflow-hidden rounded-2xl border border-graphite-700 bg-graphite-900 shadow-2xl">
+        <div className="mt-9 overflow-hidden rounded-2xl border border-white/[0.08] bg-graphite-900 shadow-2xl">
           {playing ? (
             <div className="aspect-video w-full">
               <iframe

@@ -57,7 +57,7 @@ export function ReportModal({ open, onClose }: { open: boolean; onClose: () => v
         <p className="text-xs text-graphite-500">Generated {formatDate(new Date().toISOString())}</p>
       </div>
 
-      <pre className="max-h-[45vh] max-w-full overflow-auto whitespace-pre-wrap break-words rounded-lg border border-graphite-700 bg-graphite-950 p-3.5 text-[12px] leading-relaxed text-graphite-300 sm:max-h-[50vh] sm:p-4">
+      <pre className="max-h-[45vh] max-w-full overflow-auto whitespace-pre-wrap break-words rounded-lg border border-white/[0.08] bg-graphite-950 p-3.5 text-[12px] leading-relaxed text-graphite-300 sm:max-h-[50vh] sm:p-4">
         {content}
       </pre>
 

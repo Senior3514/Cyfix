@@ -13,18 +13,26 @@ import { NextRequest, NextResponse } from "next/server";
  */
 export function middleware(request: NextRequest) {
   const nonce = Buffer.from(crypto.randomUUID()).toString("base64");
+  // next dev's React Refresh runtime applies hot updates via eval(), and its
+  // HMR client talks back over a same-origin websocket. Neither is present in
+  // `next build` output, so the production policy stays strict; without this
+  // carve-out every click in `npm run dev` silently no-ops (the CSP blocks the
+  // eval before React ever attaches its event listeners) — exactly what the
+  // README's own "Local setup" steps would hit.
+  const isDev = process.env.NODE_ENV !== "production";
 
   const csp = [
     `default-src 'self'`,
     // 'self' covers our own chunk files; the nonce covers Next's inline
     // bootstrap. Deliberately no 'strict-dynamic' — it voids the 'self'
     // allowance, which blocked every chunk and left a blank page.
-    `script-src 'self' 'nonce-${nonce}'`,
+    `script-src 'self' 'nonce-${nonce}'${isDev ? " 'unsafe-eval'" : ""}`,
     `style-src 'self' 'unsafe-inline'`,
     `img-src 'self' data: blob:`,
     `font-src 'self' data:`,
     // The scan itself runs server-side; the browser only ever talks to us.
-    `connect-src 'self'`,
+    // The dev server also needs to reach its own HMR websocket.
+    `connect-src 'self'${isDev ? " ws: http://localhost:*" : ""}`,
     `object-src 'none'`,
     `base-uri 'self'`,
     `form-action 'self'`,

@@ -97,7 +97,7 @@ function Node({
             "relative flex h-14 w-14 items-center justify-center rounded-2xl border transition-colors duration-500 sm:h-16 sm:w-16",
             active
               ? "border-teal-500/60 bg-teal-500/10 text-teal-300"
-              : "border-graphite-700 bg-graphite-900 text-graphite-600",
+              : "border-white/[0.08] bg-graphite-900 text-graphite-600",
           )}
         >
           {icon}
@@ -176,7 +176,7 @@ export function HandoffDiagram() {
         </div>
 
         <div
-          className="mt-10 rounded-2xl border border-graphite-700 bg-graphite-900/60 p-5 backdrop-blur-sm sm:p-8"
+          className="mt-10 rounded-2xl border border-white/[0.08] bg-graphite-900/60 p-5 backdrop-blur-sm sm:p-8"
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
         >
@@ -230,7 +230,7 @@ export function HandoffDiagram() {
             />
           </div>
 
-          <div className="mt-8 rounded-xl border border-graphite-700 bg-graphite-950 p-4">
+          <div className="mt-8 rounded-xl border border-white/[0.08] bg-graphite-950 p-4">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
               <span className="font-mono text-[11px] text-graphite-600">agent →</span>
               <code className="font-mono text-xs text-teal-300">{step.call}</code>

@@ -65,7 +65,7 @@ export function ScanHistory() {
       </CardHeader>
 
       <CardBody className="max-h-72 overflow-y-auto p-0">
-        <ul className="divide-y divide-graphite-700">
+        <ul className="divide-y divide-white/[0.07]">
           {entries.map((e, idx) => {
             const d = delta(e, idx);
             const active = result?.id === e.id;
@@ -122,7 +122,7 @@ export function ScanHistory() {
         </ul>
       </CardBody>
 
-      <div className="border-t border-graphite-700 px-4 py-2.5 text-[10px] leading-relaxed text-graphite-600 sm:px-5">
+      <div className="border-t border-white/[0.08] px-4 py-2.5 text-[10px] leading-relaxed text-graphite-600 sm:px-5">
         Stored in this browser only — never uploaded.
       </div>
     </Card>
