@@ -27,7 +27,7 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
       data-modal-overlay
       className="fixed inset-0 z-50 flex items-end justify-center sm:items-center sm:p-4"
     >
-      <div data-modal-backdrop className="absolute inset-0 bg-black/70 backdrop-blur-sm" onClick={onClose} />
+      <div data-modal-backdrop className="absolute inset-0 bg-black/70 backdrop-blur-md" onClick={onClose} />
       <div
         data-modal-panel
         role="dialog"
@@ -35,11 +35,11 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
         className={cn(
           // Full-width sheet anchored to the bottom on a phone; a centred
           // dialog once there is room for one.
-          "relative z-10 flex max-h-[92vh] w-full max-w-2xl flex-col overflow-y-auto rounded-t-2xl border border-graphite-600 bg-graphite-900 shadow-2xl sm:max-h-[85vh] sm:rounded-xl",
+          "glass-panel relative z-10 flex max-h-[92vh] w-full max-w-2xl flex-col overflow-y-auto rounded-t-[28px] backdrop-blur-2xl sm:max-h-[85vh] sm:rounded-[22px]",
           className,
         )}
       >
-        <div className="sticky top-0 z-10 flex items-center justify-between gap-3 border-b border-graphite-700 bg-graphite-900 px-4 py-3.5 sm:px-6 sm:py-4">
+        <div className="sticky top-0 z-10 flex items-center justify-between gap-3 border-b border-white/[0.07] bg-graphite-900/70 px-5 py-4 backdrop-blur-xl sm:px-7 sm:py-5">
           <h2 className="text-base font-semibold text-white">{title}</h2>
           <button
             onClick={onClose}
@@ -49,7 +49,7 @@ export function Modal({ open, onClose, title, children, className }: ModalProps)
             <X size={18} />
           </button>
         </div>
-        <div className="min-w-0 p-4 sm:p-6">{children}</div>
+        <div className="min-w-0 p-5 sm:p-7">{children}</div>
       </div>
     </div>
   );

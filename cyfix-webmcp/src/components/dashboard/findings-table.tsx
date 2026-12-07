@@ -71,7 +71,7 @@ export function FindingsTable({ findings, selectedId, onSelect }: FindingsTableP
         )}
       </CardHeader>
 
-      <div className="flex gap-1.5 overflow-x-auto border-b border-graphite-700 px-4 py-2.5 sm:px-5">
+      <div className="flex gap-1.5 overflow-x-auto border-b border-white/[0.08] px-4 py-2.5 sm:px-5">
         {tabs.map((t) => (
           <button
             key={t.key}
@@ -106,7 +106,7 @@ export function FindingsTable({ findings, selectedId, onSelect }: FindingsTableP
             )}
           </div>
         ) : (
-          <ul className="divide-y divide-graphite-700">
+          <ul className="divide-y divide-white/[0.07]">
             {visible.map((f) => (
               <li key={f.id}>
                 <button

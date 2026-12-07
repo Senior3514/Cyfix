@@ -56,8 +56,8 @@ export function FindingDetail({ finding }: { finding: Finding | null }) {
             </h4>
             <div className="space-y-3">
               {snippets.map((s) => (
-                <div key={s.label} className="overflow-hidden rounded-lg border border-graphite-700">
-                  <div className="flex items-center justify-between gap-2 border-b border-graphite-700 bg-graphite-900 px-3 py-2">
+                <div key={s.label} className="overflow-hidden rounded-lg border border-white/[0.08]">
+                  <div className="flex items-center justify-between gap-2 border-b border-white/[0.08] bg-graphite-900 px-3 py-2">
                     <span className="min-w-0 truncate text-[11px] font-medium text-graphite-500">
                       {s.label}
                     </span>
@@ -74,7 +74,7 @@ export function FindingDetail({ finding }: { finding: Finding | null }) {
               ))}
             </div>
 
-            <div className="mt-4 border-t border-graphite-700 pt-4">
+            <div className="mt-4 border-t border-white/[0.08] pt-4">
               <VerifyFixButton findingId={finding.id} />
             </div>
           </div>

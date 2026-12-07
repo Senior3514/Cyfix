@@ -5,7 +5,7 @@ export function Card({ className, ...props }: HTMLAttributes<HTMLDivElement>) {
   return (
     <div
       className={cn(
-        "min-w-0 max-w-full rounded-xl border border-graphite-700 bg-graphite-850/80 backdrop-blur-sm",
+        "glass-panel min-w-0 max-w-full overflow-hidden rounded-[22px] backdrop-blur-xl",
         className,
       )}
       {...props}
@@ -17,7 +17,7 @@ export function CardHeader({ className, ...props }: HTMLAttributes<HTMLDivElemen
   return (
     <div
       className={cn(
-        "flex min-w-0 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-graphite-700 px-4 py-3.5 sm:px-5 sm:py-4",
+        "flex min-w-0 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-white/[0.07] px-5 py-4 sm:px-6 sm:py-5",
         className,
       )}
       {...props}
@@ -26,9 +26,9 @@ export function CardHeader({ className, ...props }: HTMLAttributes<HTMLDivElemen
 }
 
 export function CardTitle({ className, ...props }: HTMLAttributes<HTMLHeadingElement>) {
-  return <h3 className={cn("min-w-0 font-display text-sm font-semibold text-white", className)} {...props} />;
+  return <h3 className={cn("min-w-0 font-display text-base font-semibold text-white", className)} {...props} />;
 }
 
 export function CardBody({ className, ...props }: HTMLAttributes<HTMLDivElement>) {
-  return <div className={cn("min-w-0 p-4 sm:p-5", className)} {...props} />;
+  return <div className={cn("min-w-0 p-5 sm:p-6", className)} {...props} />;
 }

@@ -92,7 +92,7 @@ function DashboardContent() {
   }
 
   return (
-    <div className="min-h-screen bg-graphite-950">
+    <div className="relative min-h-screen">
       <AppSidebar
         collapsed={collapsed}
         onToggleCollapsed={toggleCollapsed}
@@ -103,7 +103,7 @@ function DashboardContent() {
       {/* The rail is fixed, so the content pane carries the matching offset.
           Below lg the rail is a drawer and the pane keeps the full width. */}
       <div className={cn("transition-[padding] duration-200 ease-out", collapsed ? "lg:pl-[72px]" : "lg:pl-[248px]")}>
-        <header className="sticky top-0 z-30 border-b border-graphite-800/80 bg-graphite-950/90 backdrop-blur-md">
+        <header className="sticky top-0 z-30 border-b border-white/[0.06] bg-graphite-950/50 backdrop-blur-2xl">
           <div className="flex h-[57px] items-center justify-between gap-3 px-4 sm:h-[65px] sm:px-6">
             <div className="flex min-w-0 items-center gap-3">
               <button

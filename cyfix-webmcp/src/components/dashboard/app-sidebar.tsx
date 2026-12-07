@@ -88,7 +88,7 @@ export function AppSidebar({ collapsed, onToggleCollapsed, mobileOpen, onCloseMo
       <aside
         aria-label="Cyfix navigation"
         className={cn(
-          "fixed inset-y-0 left-0 z-50 flex flex-col border-r border-graphite-800 bg-graphite-900/95 backdrop-blur-xl transition-[width,transform] duration-200 ease-out",
+          "fixed inset-y-0 left-0 z-50 flex flex-col border-r border-white/[0.06] bg-graphite-900/55 backdrop-blur-2xl transition-[width,transform] duration-200 ease-out",
           collapsed ? "lg:w-[72px]" : "lg:w-[248px]",
           // Mobile keeps the full width regardless of the desktop collapse state.
           "w-[264px]",
@@ -96,7 +96,7 @@ export function AppSidebar({ collapsed, onToggleCollapsed, mobileOpen, onCloseMo
         )}
       >
         {/* Brand. The link out to the landing page. */}
-        <div className="flex h-[61px] shrink-0 items-center justify-between gap-2 border-b border-graphite-800 px-4 sm:h-[69px]">
+        <div className="flex h-[61px] shrink-0 items-center justify-between gap-2 border-b border-white/[0.06] px-4 sm:h-[69px]">
           <Link
             href="/"
             title="Cyfix home"
@@ -166,9 +166,9 @@ export function AppSidebar({ collapsed, onToggleCollapsed, mobileOpen, onCloseMo
           </div>
         </nav>
 
-        <div className="shrink-0 border-t border-graphite-800 p-3">
+        <div className="shrink-0 border-t border-white/[0.06] p-3">
           {showLabels && (
-            <div className="mb-3 rounded-lg border border-graphite-800 bg-graphite-850/60 px-3 py-2.5">
+            <div className="mb-3 glass-panel rounded-xl px-3 py-2.5">
               <p className="text-[10px] font-semibold uppercase tracking-wider text-graphite-600">
                 Current target
               </p>

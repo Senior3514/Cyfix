@@ -102,7 +102,7 @@ export function DomainForm() {
                 spellCheck={false}
                 enterKeyHint="go"
                 aria-describedby="cyfix-authorization"
-                className="w-full rounded-lg border border-graphite-600 bg-graphite-900 py-3 pl-9 pr-10 text-base text-white placeholder:text-graphite-600 focus:border-teal-500 focus:outline-none focus:ring-1 focus:ring-teal-500 sm:py-2.5 sm:text-sm"
+                className="w-full rounded-lg border border-white/10 bg-graphite-950/40 py-3 pl-9 pr-10 text-base text-white placeholder:text-graphite-600 focus:border-teal-500 focus:outline-none focus:ring-1 focus:ring-teal-500 sm:py-2.5 sm:text-sm"
               />
               {domain && !isScanning && (
                 <button
@@ -123,7 +123,7 @@ export function DomainForm() {
                     key={t}
                     type="button"
                     onClick={() => setDomain(t)}
-                    className="rounded-full border border-graphite-700 bg-graphite-900/80 px-3 py-1.5 text-[11px] text-graphite-400 transition-colors hover:border-teal-500/60 hover:text-white"
+                    className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[11px] text-graphite-400 transition-colors hover:border-teal-500/60 hover:text-white"
                   >
                     {t}
                   </button>
@@ -134,7 +134,7 @@ export function DomainForm() {
 
           <label
             id="cyfix-authorization"
-            className="flex cursor-pointer items-start gap-3 rounded-lg border border-graphite-700 bg-graphite-900/60 p-3.5"
+            className="flex cursor-pointer items-start gap-3 rounded-xl border border-white/10 bg-white/[0.04] p-3.5"
           >
             <input
               type="checkbox"

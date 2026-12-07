@@ -55,7 +55,7 @@ function ToolCard({ tool }: { tool: ModelContextToolDef }) {
   const serialized = output === null ? "" : JSON.stringify(output, null, 2);
 
   return (
-    <div className="min-w-0 rounded-lg border border-graphite-700 bg-graphite-900/60">
+    <div className="min-w-0 rounded-lg border border-white/[0.08] bg-graphite-900/60">
       <button
         onClick={() => setExpanded((v) => !v)}
         aria-expanded={expanded}
@@ -74,7 +74,7 @@ function ToolCard({ tool }: { tool: ModelContextToolDef }) {
       </button>
 
       {expanded && (
-        <div className="min-w-0 space-y-3 border-t border-graphite-700 px-4 py-3.5">
+        <div className="min-w-0 space-y-3 border-t border-white/[0.08] px-4 py-3.5">
           {needsDomain && (
             <p className="text-xs leading-relaxed text-graphite-500">
               Uses the domain currently entered above (

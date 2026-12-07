@@ -48,7 +48,7 @@ export function DashboardEmptyState() {
         <ol className="space-y-4">
           {STEPS.map((s, i) => (
             <li key={s.title} className="flex gap-3.5">
-              <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-graphite-700 bg-graphite-800 text-teal-400">
+              <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-white/[0.08] bg-graphite-800 text-teal-400">
                 <s.icon size={16} />
               </span>
               <div className="min-w-0">
@@ -62,7 +62,7 @@ export function DashboardEmptyState() {
           ))}
         </ol>
 
-        <div className="flex flex-col gap-3 border-t border-graphite-700 pt-5 sm:flex-row sm:items-center">
+        <div className="flex flex-col gap-3 border-t border-white/[0.08] pt-5 sm:flex-row sm:items-center">
           <Button onClick={() => loadDemo()} className="w-full shrink-0 whitespace-nowrap sm:w-auto">
             <Sparkles size={16} />
             Load demo data

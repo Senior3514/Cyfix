@@ -64,7 +64,7 @@ export function CoverageMap({
             className={cn(
               "group relative h-7 w-7 shrink-0 rounded-md border transition-all duration-200",
               f.passed
-                ? "border-graphite-700 bg-graphite-800/70 hover:border-graphite-500"
+                ? "border-white/[0.08] bg-graphite-800/70 hover:border-graphite-500"
                 : "border-transparent hover:scale-110",
               selectedId === f.id && "ring-2 ring-teal-400 ring-offset-2 ring-offset-graphite-850",
             )}

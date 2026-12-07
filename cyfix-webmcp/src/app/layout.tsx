@@ -77,6 +77,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`dark ${display.variable} ${body.variable} ${mono.variable}`}
     >
       <body className="min-h-screen font-sans antialiased">
+        <div className="ambient-glow" aria-hidden="true">
+          <span className="left-[-10%] top-[-10%] h-[520px] w-[520px] bg-teal-500/60 sm:h-[640px] sm:w-[640px]" />
+          <span className="right-[-15%] top-[8%] h-[460px] w-[460px] bg-teal-700/50 sm:h-[560px] sm:w-[560px]" />
+          <span className="bottom-[-15%] left-[20%] h-[480px] w-[480px] bg-graphite-600/40 sm:h-[600px] sm:w-[600px]" />
+        </div>
         <WebMcpProvider />
         {children}
       </body>

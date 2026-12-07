@@ -78,8 +78,8 @@ export function LiveScan() {
     <div className="relative">
       <div className="absolute -inset-4 -z-10 rounded-3xl bg-teal-500/10 blur-3xl sm:-inset-6" />
 
-      <div className="overflow-hidden rounded-2xl border border-graphite-700 bg-graphite-900/90 shadow-2xl">
-        <div className="flex items-center justify-between gap-3 border-b border-graphite-700 px-4 py-3 sm:px-5 sm:py-3.5">
+      <div className="glass-panel overflow-hidden rounded-[22px] backdrop-blur-xl">
+        <div className="flex items-center justify-between gap-3 border-b border-white/[0.07] px-4 py-3 sm:px-5 sm:py-3.5">
           <span className="flex items-center gap-2 font-display text-xs font-semibold text-white">
             <ShieldCheck size={14} className="text-teal-400" />
             Scan a domain, right here
@@ -104,7 +104,7 @@ export function LiveScan() {
               autoComplete="off"
               spellCheck={false}
               enterKeyHint="go"
-              className="w-full rounded-lg border border-graphite-600 bg-graphite-950 py-3 pl-9 pr-3 text-base text-white placeholder:text-graphite-600 focus:border-teal-500 focus:outline-none focus:ring-1 focus:ring-teal-500 sm:text-sm"
+              className="w-full rounded-lg border border-white/10 bg-graphite-950/50 py-3 pl-9 pr-3 text-base text-white placeholder:text-graphite-600 focus:border-teal-500 focus:outline-none focus:ring-1 focus:ring-teal-500 sm:text-sm"
             />
           </div>
 
@@ -115,7 +115,7 @@ export function LiveScan() {
                   key={q}
                   type="button"
                   onClick={() => setDomain(q)}
-                  className="rounded-full border border-graphite-700 bg-graphite-950 px-3 py-1.5 font-mono text-[11px] text-graphite-400 transition-colors hover:border-teal-500/60 hover:text-white"
+                  className="rounded-full border border-white/10 bg-graphite-950/40 px-3 py-1.5 font-mono text-[11px] text-graphite-400 transition-colors hover:border-teal-500/60 hover:text-white"
                 >
                   {q}
                 </button>
@@ -124,7 +124,7 @@ export function LiveScan() {
           )}
 
           {/* The gate, on screen one. Not a promise in a paragraph. */}
-          <label className="flex cursor-pointer items-start gap-3 rounded-lg border border-graphite-700 bg-graphite-950/80 p-3">
+          <label className="flex cursor-pointer items-start gap-3 rounded-lg border border-white/10 bg-graphite-950/40 p-3">
             <input
               type="checkbox"
               checked={authorized}
@@ -183,7 +183,7 @@ export function LiveScan() {
         </form>
 
         {result && (
-          <div className="border-t border-graphite-700">
+          <div className="border-t border-white/[0.07]">
             <div className="flex items-center justify-between gap-4 px-4 py-4 sm:px-5">
               <div className="min-w-0">
                 <p className="flex flex-wrap items-center gap-2 text-xs text-graphite-500">
@@ -207,7 +207,7 @@ export function LiveScan() {
               {top.map((f) => (
                 <div
                   key={f.id}
-                  className="flex items-center justify-between gap-3 rounded-lg border border-graphite-700 bg-graphite-850 px-3.5 py-2.5"
+                  className="flex items-center justify-between gap-3 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2.5"
                 >
                   <span className="min-w-0 text-xs leading-snug text-graphite-300">{f.title}</span>
                   <SeverityBadge severity={f.severity} passed={f.passed} />
@@ -218,7 +218,7 @@ export function LiveScan() {
             <Link
               href="/app"
               className={cn(
-                "flex min-h-[48px] items-center justify-center gap-2 border-t border-graphite-700 bg-graphite-950/60 px-5 text-sm font-medium text-teal-300 transition-colors hover:bg-graphite-850 hover:text-teal-200",
+                "flex min-h-[48px] items-center justify-center gap-2 border-t border-white/[0.07] bg-graphite-950/30 px-5 text-sm font-medium text-teal-300 transition-colors hover:bg-white/[0.05] hover:text-teal-200",
               )}
             >
               Open the full dashboard — explanations, fixes, agent console
@@ -228,7 +228,7 @@ export function LiveScan() {
         )}
 
         {!result && (
-          <div className="border-t border-graphite-700 px-4 py-3 font-mono text-[10px] leading-relaxed text-teal-400/70 sm:px-5 sm:text-[11px]">
+          <div className="border-t border-white/[0.07] px-4 py-3 font-mono text-[10px] leading-relaxed text-teal-400/70 sm:px-5 sm:text-[11px]">
             agent → prepare_scan(&quot;acme.com&quot;) · awaiting human approval
           </div>
         )}

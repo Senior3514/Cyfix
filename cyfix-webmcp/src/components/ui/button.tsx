@@ -11,11 +11,12 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variants: Record<Variant, string> = {
   primary:
-    "bg-teal-500 text-graphite-950 hover:bg-teal-400 shadow-glow disabled:hover:bg-teal-500",
+    "bg-gradient-to-b from-teal-400 to-teal-500 text-graphite-950 shadow-glow hover:from-teal-300 hover:to-teal-400 disabled:hover:from-teal-400 disabled:hover:to-teal-500",
   secondary:
-    "bg-graphite-800 text-white border border-graphite-600 hover:border-teal-500/60 hover:bg-graphite-700",
-  ghost: "bg-transparent text-graphite-500 hover:text-white hover:bg-graphite-800",
-  danger: "bg-severity-critical/10 text-severity-critical border border-severity-critical/40 hover:bg-severity-critical/20",
+    "bg-white/[0.06] text-white border border-white/10 backdrop-blur-md hover:bg-white/10 hover:border-white/20",
+  ghost: "bg-transparent text-graphite-500 hover:text-white hover:bg-white/[0.06]",
+  danger:
+    "bg-severity-critical/10 text-severity-critical border border-severity-critical/30 backdrop-blur-md hover:bg-severity-critical/15",
 };
 
 // Minimum heights keep every control inside a comfortable touch target
@@ -31,7 +32,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     <button
       ref={ref}
       className={cn(
-        "inline-flex items-center justify-center rounded-lg font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50",
+        "inline-flex items-center justify-center rounded-xl font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50",
         variants[variant],
         sizes[size],
         className,
